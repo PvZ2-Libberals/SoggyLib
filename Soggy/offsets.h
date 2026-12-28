@@ -39,6 +39,9 @@ constexpr uintptr_t CONFIG_USAGE_SHARING       = 2579;
 // constexpr uintptr_t OFF_ZoomSubtractor = 0xB4E894;
 constexpr uintptr_t OFF_BoardLayout = 0xAA09E0;
 constexpr uintptr_t OFF_BoardZoom2 = 0xAA0C40;
+constexpr uintptr_t OFF_ShakeBoard = 0xABB580;
+constexpr uintptr_t OFF_WeakPtrValid = 0x5D8ABC;
+constexpr uintptr_t OFF_StreetDinos = 0x6F0EE0;
 
 constexpr uintptr_t BOARD_280 = 1120;   // 0x460 
 constexpr uintptr_t BOARD_281 = 1124;   // 0x464
@@ -47,6 +50,8 @@ constexpr uintptr_t BOARD_284 = 1136;   // 0x470
 constexpr uintptr_t BOARD_285 = 1140;   // 0x474
 constexpr uintptr_t BOARD_286 = 1144;   // 0x478
 constexpr uintptr_t BOARD_270 = 1080;   // 0x438
+constexpr uintptr_t BOARD_CAMERA_X = 68;     // 0x44
+constexpr uintptr_t BOARD_ACTION_MGR = 800;  // 0x320
 
 constexpr uintptr_t OFF_IconLoader       = 0x5E7AA4;
 constexpr uintptr_t OFF_IconResourceN    = 0x2576AA0;

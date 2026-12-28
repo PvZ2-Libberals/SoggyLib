@@ -1,15 +1,15 @@
-# Soggylib
+# Soggylib rewritten
+(nothing changed much tbh)
 
-A shared library for **Plants vs. Zombies 2** modding and library template. (64-bit ONLY!!!!!)
-Yes, another one. No, this one's actually good.
+a shared library for **Plants vs. Zombies 2** modding and library template. (64-bit ONLY!!!!!)
 
-This library required [SnowieLib](https://docs.google.com/document/d/19QHfOEH8m9cn9DTCF7gGqe-M2IGAHYiUU4wgd0guKf8/edit?tab=t.0#heading=h.7ifa0oiaoxmt) Because some offsets might changes, so make sure to install slib :)
+[SnowieLib](https://docs.google.com/document/d/19QHfOEH8m9cn9DTCF7gGqe-M2IGAHYiUU4wgd0guKf8/edit?tab=t.0#heading=h.7ifa0oiaoxmt) required because this dumbass uses slib when making this.
 
 ---
 
 # Target
 
-PvZ2 **9.6.1** (ARM64).
+PvZ2 **9.6.1** (ARM64)
 
 Got a different version? Cool. Update `offsets.h` yourself. good luck
 
@@ -17,7 +17,7 @@ Got a different version? Cool. Update `offsets.h` yourself. good luck
 
 # Features
 
-- **Full lawn (wide view)** toggle in Settings - Change view angle. (add widescreen fix yourself tho)
+- **Full lawn (wide view)** toggle in Settings - Change view angle.
 - Hide worldmap path (this is hell for me) - overwrite `m_unlockedNarrationID` (because I can't register new field) to hide the path (m_parentEvent)
 ```json
 "m_parentEvent": "egypt_10",
@@ -28,7 +28,6 @@ Got a different version? Cool. Update `offsets.h` yourself. good luck
 ---
 
 # Usage
-You need to have [Snowie's lib](https://docs.google.com/document/d/19QHfOEH8m9cn9DTCF7gGqe-M2IGAHYiUU4wgd0guKf8/edit?tab=t.0#heading=h.7ifa0oiaoxmt) installed first
 
 1. Yeet `libSoggy.so` into your APK's `lib/arm64-v8a/` folder
 2. Paste this code in `smali_classes2\com\popcap\PvZ2\PvZ2GameActivity`
@@ -37,8 +36,6 @@ You need to have [Snowie's lib](https://docs.google.com/document/d/19QHfOEH8m9cn
    .line 57
     invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
    ```
-4. Launch the game
-5. Figure out the feature
 
 ---
 
@@ -46,16 +43,15 @@ You need to have [Snowie's lib](https://docs.google.com/document/d/19QHfOEH8m9cn
 
 ## Uses **CMake**. (Surprise hah.)
 
-Just run `build.bat`. Edit `NDK_PATH` at the top if your NDK isn't at `C:/Android/ndk`.
+Edit `NDK_PATH` at the top if your NDK isn't at `C:/Android/ndk` and run `build.bat`
 
-If it explodes, you're probably missing:
+nee:
 
 - Android NDK **r25+**
 - CMake **3.18+**
 - Ninja
-- Patience
 
-Output: `output/libSoggy.so`
+output: `output/libSoggy.so`
 
 ---
 
@@ -69,33 +65,19 @@ Requires [ADB](https://developer.android.com/tools/adb) installed and on your `P
 adb logcat -s Soggy:* crash_dump:*
 ```
 
-## Network emulator (MuMu, BlueStacks, LDPlayer, physical over Wi-Fi)
+## network emulator
 
 ```bash
 adb connect <emulator-ip>:<port>
-adb logcat -s Soggy:* crash_dump:*
+adb logcat -s Soggy:*
 ```
 
-Common emulator ports:
+emulator ports:
 ```
 MuMu : 7555
 BlueStacks 5 : 5555
 LDPlayer : 5555
 Android Studio AVD : 5554
-```
-
-## Clear log and follow (Recommended)
-
-```bash
-adb logcat -c && adb logcat -s Soggy:* crash_dump:*
-```
-
-`-c` clears the buffer, `-s` silences all other tags.
-
-## Save to file
-
-```bash
-adb logcat -s Soggy:* crash_dump:* > soggy.log
 ```
 
 ---
@@ -115,7 +97,7 @@ adb logcat -s Soggy:* crash_dump:* > soggy.log
 - **[Plants vs Zombie discord (not offical one)](https://discord.gg/pvz)** - Awesome community
 - **[Original Full lawn tab](https://github.com/CongJian833/PvZ2-LawnZoomTab)** - Original repo for full lawn from 9.8.1 [video](https://www.bilibili.com/video/BV1iNbX6DEy7/)
 - **[Renojackson's Awesome lib](https://github.com/RenoJson/ARM64_example_injection_for_PvZ2/)** - Bunches of cool stuff for ARM64 lib
-- [**Snowie'slib**](https://docs.google.com/document/d/19QHfOEH8m9cn9DTCF7gGqe-M2IGAHYiUU4wgd0guKf8/edit?tab=t.0#heading=h.7ifa0oiaoxmt) - Because Slib's libPvZ2 changed, you'll need this
+- [**Snowie's lib**](https://docs.google.com/document/d/19QHfOEH8m9cn9DTCF7gGqe-M2IGAHYiUU4wgd0guKf8/edit?tab=t.0#heading=h.7ifa0oiaoxmt) - Because Slib's libPvZ2 changed, you'll need this
 
 ---
 
@@ -128,5 +110,5 @@ PvZ2 belongs to PopCap / EA. Not affiliated, not endorsed, not sued (yet).
 
 ---
 
-# Side project
-Hey glad you made it this far, I guess wanna say that I'm currently working on **PvZ2 Soggy** which include **everything** in this lib (obviously) and bunch of cool contents, If you interested on being tester, feel free to send me a DM (aasu_rel). farewell modders.
+# note
+I'm not dead (yet)
