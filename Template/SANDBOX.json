@@ -38,7 +38,9 @@
 			],
     		"objclass": "SandboxModuleProps",
     		"objdata": {
-				"MadeBySoggy": true
+				"MadeBySoggy": true,
+				"UnlockedPlantsOnly": true,
+				"UnlockedZombiesOnly": true
 			}
 		},
 		{
