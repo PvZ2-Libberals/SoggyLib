@@ -1,9 +1,8 @@
-# Soggylib rewritten
-(nothing changed much tbh)
+# Soggylib
 
-a shared library for **Plants vs. Zombies 2** modding and library template. (64-bit ONLY!!!!!)
+a shared library for **Plants vs. Zombies 2** modding and library template (sorta) (64-bit ONLY!!!!!)
 
-[SnowieLib](https://docs.google.com/document/d/19QHfOEH8m9cn9DTCF7gGqe-M2IGAHYiUU4wgd0guKf8/edit?tab=t.0#heading=h.7ifa0oiaoxmt) required because this dumbass uses slib when making this.
+[SnowieLib](https://docs.google.com/document/d/19QHfOEH8m9cn9DTCF7gGqe-M2IGAHYiUU4wgd0guKf8/edit?tab=t.0#heading=h.7ifa0oiaoxmt) required because this dumbass uses slib when making this. (will move to regular libPvZ2.so later)
 
 ---
 
@@ -24,6 +23,8 @@ Got a different version? Cool. Update `offsets.h` yourself. good luck
 "m_unlockedNarrationID": "egypt_10",
 ```
 - Build date in build version tab in setting
+- Animated main menu (template available)
+- Sandbox
 
 ---
 
@@ -57,15 +58,13 @@ output: `output/libSoggy.so`
 
 # Logging with ADB
 
-Requires [ADB](https://developer.android.com/tools/adb) installed and on your `PATH`.
-
 ## USB device
 
 ```bash
 adb logcat -s Soggy:* crash_dump:*
 ```
 
-## network emulator
+## network emulator (this work with wireless debugging)
 
 ```bash
 adb connect <emulator-ip>:<port>
@@ -111,4 +110,4 @@ PvZ2 belongs to PopCap / EA. Not affiliated, not endorsed, not sued (yet).
 ---
 
 # note
-I'm not dead (yet)
+SANDBOX IS FINALLY FINISH BOIIIIIIIIII, source code expected in march 2027

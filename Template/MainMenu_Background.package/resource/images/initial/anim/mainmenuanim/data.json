@@ -1,0 +1,123 @@
+{
+	"version": 6,
+	"resolution": 1536,
+	"position": {
+		"x": 0,
+		"y": 0
+	},
+	"image": {
+		"mainmenu_background_1020x765": {
+			"id": "0_MAINMENU_BACKGROUND_1020X765",
+			"dimension": {
+				"width": 797,
+				"height": 598
+			},
+			"additional": null
+		},
+		"mainmenu_background_115x266": {
+			"id": "0_MAINMENU_BACKGROUND_115X266",
+			"dimension": {
+				"width": 90,
+				"height": 208
+			},
+			"additional": null
+		},
+		"mainmenu_background_177x176": {
+			"id": "0_MAINMENU_BACKGROUND_177X176",
+			"dimension": {
+				"width": 139,
+				"height": 138
+			},
+			"additional": null
+		},
+		"mainmenu_background_221X220": {
+			"id": "0_MAINMENU_BACKGROUND_221X220",
+			"dimension": {
+				"width": 173,
+				"height": 172
+			},
+			"additional": null
+		},
+		"mainmenu_background_236x313": {
+			"id": "0_MAINMENU_BACKGROUND_236X313",
+			"dimension": {
+				"width": 185,
+				"height": 245
+			},
+			"additional": null
+		},
+		"mainmenu_background_244x639": {
+			"id": "0_MAINMENU_BACKGROUND_244X639",
+			"dimension": {
+				"width": 191,
+				"height": 500
+			},
+			"additional": null
+		},
+		"mainmenu_background_273x284": {
+			"id": "0_MAINMENU_BACKGROUND_273X284",
+			"dimension": {
+				"width": 214,
+				"height": 222
+			},
+			"additional": null
+		},
+		"mainmenu_background_278x335": {
+			"id": "0_MAINMENU_BACKGROUND_278X335",
+			"dimension": {
+				"width": 218,
+				"height": 262
+			},
+			"additional": null
+		},
+		"mainmenu_background_286x276": {
+			"id": "0_MAINMENU_BACKGROUND_286X276",
+			"dimension": {
+				"width": 224,
+				"height": 216
+			},
+			"additional": null
+		},
+		"mainmenu_background_370x419": {
+			"id": "0_MAINMENU_BACKGROUND_370X419",
+			"dimension": {
+				"width": 290,
+				"height": 328
+			},
+			"additional": null
+		},
+		"mainmenu_background_636x273": {
+			"id": "0_MAINMENU_BACKGROUND_636X273",
+			"dimension": {
+				"width": 497,
+				"height": 214
+			},
+			"additional": null
+		},
+		"mainmenu_background_94x296": {
+			"id": "0_MAINMENU_BACKGROUND_94X296",
+			"dimension": {
+				"width": 74,
+				"height": 232
+			},
+			"additional": null
+		},
+		"mainmenu_background_962x527": {
+			"id": "0_MAINMENU_BACKGROUND_962X527",
+			"dimension": {
+				"width": 752,
+				"height": 412
+			},
+			"additional": null
+		},
+		"mainmenu_background_anim": {
+			"id": "0_MAINMENU_BACKGROUND_ANIM",
+			"dimension": {
+				"width": 1600,
+				"height": 1200
+			},
+			"additional": null
+		}
+	},
+	"sprite": {}
+}

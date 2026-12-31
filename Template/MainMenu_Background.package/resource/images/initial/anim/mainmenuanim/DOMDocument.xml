@@ -1,0 +1,76 @@
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" frameRate="60" width="2048.000000" height="1536.000000" xflVersion="2.971">
+    <folders>
+        <DOMFolderItem name="media" isExpanded="true"/>
+        <DOMFolderItem name="image" isExpanded="true"/>
+        <DOMFolderItem name="sprite" isExpanded="true"/>
+        <DOMFolderItem name="label" isExpanded="true"/>
+    </folders>
+    <media>
+        <DOMBitmapItem name="media/mainmenu_background_1020x765" href="media/mainmenu_background_1020x765.png"/>
+        <DOMBitmapItem name="media/mainmenu_background_115x266" href="media/mainmenu_background_115x266.png"/>
+        <DOMBitmapItem name="media/mainmenu_background_177x176" href="media/mainmenu_background_177x176.png"/>
+        <DOMBitmapItem name="media/mainmenu_background_221X220" href="media/mainmenu_background_221X220.png"/>
+        <DOMBitmapItem name="media/mainmenu_background_236x313" href="media/mainmenu_background_236x313.png"/>
+        <DOMBitmapItem name="media/mainmenu_background_244x639" href="media/mainmenu_background_244x639.png"/>
+        <DOMBitmapItem name="media/mainmenu_background_273x284" href="media/mainmenu_background_273x284.png"/>
+        <DOMBitmapItem name="media/mainmenu_background_278x335" href="media/mainmenu_background_278x335.png"/>
+        <DOMBitmapItem name="media/mainmenu_background_286x276" href="media/mainmenu_background_286x276.png"/>
+        <DOMBitmapItem name="media/mainmenu_background_370x419" href="media/mainmenu_background_370x419.png"/>
+        <DOMBitmapItem name="media/mainmenu_background_636x273" href="media/mainmenu_background_636x273.png"/>
+        <DOMBitmapItem name="media/mainmenu_background_94x296" href="media/mainmenu_background_94x296.png"/>
+        <DOMBitmapItem name="media/mainmenu_background_962x527" href="media/mainmenu_background_962x527.png"/>
+        <DOMBitmapItem name="media/mainmenu_background_anim" href="media/mainmenu_background_anim.png"/>
+    </media>
+    <symbols>
+        <Include href="image/mainmenu_background_1020x765.xml"/>
+        <Include href="image/mainmenu_background_115x266.xml"/>
+        <Include href="image/mainmenu_background_177x176.xml"/>
+        <Include href="image/mainmenu_background_221X220.xml"/>
+        <Include href="image/mainmenu_background_236x313.xml"/>
+        <Include href="image/mainmenu_background_244x639.xml"/>
+        <Include href="image/mainmenu_background_273x284.xml"/>
+        <Include href="image/mainmenu_background_278x335.xml"/>
+        <Include href="image/mainmenu_background_286x276.xml"/>
+        <Include href="image/mainmenu_background_370x419.xml"/>
+        <Include href="image/mainmenu_background_636x273.xml"/>
+        <Include href="image/mainmenu_background_94x296.xml"/>
+        <Include href="image/mainmenu_background_962x527.xml"/>
+        <Include href="image/mainmenu_background_anim.xml"/>
+        <Include href="label/idle.xml"/>
+    </symbols>
+    <timelines>
+        <DOMTimeline name="animation">
+            <layers>
+                <DOMLayer name="label">
+                    <frames>
+                        <DOMFrame index="0" duration="600" name="idle" labelType="name">
+                            <elements/>
+                        </DOMFrame>
+                    </frames>
+                </DOMLayer>
+                <DOMLayer name="action">
+                    <frames>
+                        <DOMFrame index="0" duration="599">
+                            <elements/>
+                        </DOMFrame>
+                        <DOMFrame index="599">
+                            <Actionscript>
+                                <script><![CDATA[stop();]]></script>
+                            </Actionscript>
+                            <elements/>
+                        </DOMFrame>
+                    </frames>
+                </DOMLayer>
+                <DOMLayer name="instance">
+                    <frames>
+                        <DOMFrame index="0" duration="600">
+                            <elements>
+                                <DOMSymbolInstance libraryItemName="label/idle" symbolType="graphic" loop="loop"/>
+                            </elements>
+                        </DOMFrame>
+                    </frames>
+                </DOMLayer>
+            </layers>
+        </DOMTimeline>
+    </timelines>
+</DOMDocument>
